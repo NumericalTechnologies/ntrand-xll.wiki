@@ -9,4 +9,3 @@
  - (Excel 2007 or later) Click Microsoft Office button, click Excel Options, click Add-Ins, and then click GO button to open a dialog box. Specify NtRand***.xll, and then click OK.
 7. In the dialog box, select the “NtRand Addin” check box, and then click OK.
 8. As far as the NtRand Addin is selected in Excel, you can use the NtRand’s features not limited to the NtRand sample sheets.
-Let’s get started on seeing [a tutorial video and using sample sheets](http://www.ntrand.com/download/#local_sampleFiles)!
