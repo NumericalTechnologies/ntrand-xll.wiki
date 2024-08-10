@@ -1,0 +1,12 @@
+1. If you have installed older version of NtRand on your PC, you must uninstall it first. You cannot overwrite existing NtRand module, because Microsoft Excel caches add-ins into its own repository.
+2. Download the zip file from the Release section into a suitable directory.
+3. On your computer, extract the downloaded NtRand###_x86.zip or NtRand###_x64.zip file and get the following files:
+ - NtRand***.xll: NtRand Excel add-in program
+4. Locate NtRand***.xll to any directory. The latest version of Excel instructs a directory named “Addin” as default. Move NtRand***.xll therein.
+5. Start Excel.
+6. Specifying NtRand***.xll by your Excel versions (Before or after Excel 2007).
+ - (Before Excel 2007) On the “Tools” menu, click “Add-ins…”, and then click “Browse…” button to open a dialog box. Specify NtRand***.xll, and then click OK.
+ - (Excel 2007 or later) Click Microsoft Office button, click Excel Options, click Add-Ins, and then click GO button to open a dialog box. Specify NtRand***.xll, and then click OK.
+7. In the dialog box, select the “NtRand Addin” check box, and then click OK.
+8. As far as the NtRand Addin is selected in Excel, you can use the NtRand’s features not limited to the NtRand sample sheets.
+Let’s get started on seeing [a tutorial video and using sample sheets](http://www.ntrand.com/download/#local_sampleFiles)!
